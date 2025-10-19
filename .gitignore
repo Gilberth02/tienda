@@ -1,0 +1,41 @@
+# --- Archivos del sistema ---
+.DS_Store
+Thumbs.db
+
+# --- Carpetas de IDE / editor ---
+.vscode/
+.idea/
+
+# --- Caché y temporales ---
+cache/
+tmp/
+*.log
+*.cache
+*.tmp
+*.bak
+
+# --- Sesiones PHP ---
+session/
+
+# --- Archivos sensibles / configuración ---
+.env
+.env.*
+config/*.local.php
+config/secret*.php
+
+# --- Subidas de archivos / datos pesados ---
+uploads/
+storage/
+
+# --- Bases de datos locales (solo sube .sql si quieres) ---
+*.sql
+*.sqlite
+
+# --- XAMPP / Windows ---
+xampp/
+
+# --- Dependencias PHP (Composer) ---
+vendor/
+
+# --- Dependencias Node.js ---
+node_modules/
